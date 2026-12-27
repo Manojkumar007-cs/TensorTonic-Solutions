@@ -1,4 +1,3 @@
 import numpy as np
-import math
 def euclidean_distance(x: list, y: list) -> float:
-    return math.sqrt(sum((a-b)**2 for a,b in zip(x,y)))
+    return np.linalg.norm(np.asarray(x,dtype = np.float64) - np.asarray(y,dtype = np.float64))
